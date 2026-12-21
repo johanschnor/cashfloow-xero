@@ -1,0 +1,25 @@
+{
+  "name": "cashfloow-xero",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cashfloow for Xero: Cashfloow's cash flow, receivables, supplier and sales analyses on data that Claude reads with Xero's own connector. Free.",
+  "main": "mcp-server.js",
+  "scripts": {
+    "start": "node mcp-server.js",
+    "test": "node test/xero.test.mjs",
+    "build:mcpb": "node scripts/build-mcpb.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "cashfloow": "file:../cashfloow",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "2.1.2"
+  },
+  "license": "MIT"
+}

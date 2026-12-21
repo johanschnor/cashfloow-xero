@@ -1,0 +1,40 @@
+{
+  "manifest_version": "0.3",
+  "name": "cashfloow-xero",
+  "display_name": "Cashfloow for Xero",
+  "version": "1.0.0",
+  "description": "13-week cash forecast, customers tying up cash, sales forecasts and anomalies from your books in Xero.",
+  "long_description": "Cashfloow for Xero gives Claude finished analyses of your books instead of raw data: a 13-week cash forecast with risk, which customers tie up cash and have become slower to pay, sales forecasts with tested error measures, possible duplicate invoices and unusual amounts.\n\nIt works together with Xero's own connector in Claude. Claude reads invoices, bills and the aged reports with that connector and passes them to Cashfloow page by page. Cashfloow checks every page, refuses rows that do not add up, and checks the open items against Xero's own totals before it answers. Cashfloow has no access to Xero itself, needs no keys and writes nothing anywhere.\n\nVAT deadlines for the UK, Australia, New Zealand and Ireland. Sample data works without Xero.\n\nNot affiliated with Xero.",
+  "author": {
+    "name": "Offlist",
+    "url": "https://offlist.dk"
+  },
+  "homepage": "https://offlist.dk",
+  "license": "MIT",
+  "icon": "icon.png",
+  "keywords": ["xero", "cash-flow", "cash-forecast", "accounting", "receivables", "vat", "bas", "gst"],
+  "server": {
+    "type": "node",
+    "entry_point": "mcp-server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/mcp-server.js"],
+      "env": {
+        "CASHFLOOW_LANG": "${user_config.english}"
+      }
+    }
+  },
+  "user_config": {
+    "english": {
+      "type": "boolean",
+      "title": "English",
+      "description": "Tools and answers in English. Off = Danish.",
+      "default": true,
+      "required": false
+    }
+  },
+  "compatibility": {
+    "platforms": ["darwin", "win32"],
+    "runtimes": { "node": ">=18.0.0" }
+  }
+}
