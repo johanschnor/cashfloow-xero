@@ -52,7 +52,7 @@ The amount is the tax on sales minus the tax on purchases in the period, with th
 
 ## Development
 
-The analyses come from the open-source [cashfloow](https://github.com/johanschnor/cashfloow) package in `../cashfloow`.
+The analyses come from the open-source [cashfloow](https://github.com/johanschnor/cashfloow) package on npm, pinned to an exact version in `package.json`.
 
 ```bash
 npm install

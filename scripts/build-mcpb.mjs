@@ -21,7 +21,7 @@ fs.mkdirSync(dist, { recursive: true });
 for (const f of ["mcp-server.js", "lib", "package.json", ".npmrc", "LICENSE", "README.md", "icon.png"]) {
   fs.cpSync(path.join(root, f), path.join(stage, f), { recursive: true });
 }
-// A local "file:../cashfloow" dependency must point at the same folder from the staging directory.
+// A local "file:" dependency (e.g. a core checkout while developing) must point at the same folder from the staging directory.
 const staged = JSON.parse(fs.readFileSync(path.join(stage, "package.json"), "utf8"));
 for (const [name, spec] of Object.entries(staged.dependencies)) {
   if (spec.startsWith("file:")) staged.dependencies[name] = "file:" + path.resolve(root, spec.slice(5));
