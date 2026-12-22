@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.johanschnor/cashfloow-xero",
+  "title": "Cashfloow for Xero",
+  "description": "Cash forecast, receivables and VAT deadlines from Xero, with Xero's own connector. Free.",
+  "repository": {
+    "url": "https://github.com/johanschnor/cashfloow-xero",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/johanschnor/cashfloow-xero/releases/download/v1.0.0/cashfloow-xero-1.0.0.mcpb",
+      "fileSha256": "95e30002f47c896c0d33040049effa240ca9bac54a6f513674883646de359f26",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
