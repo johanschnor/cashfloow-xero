@@ -59,11 +59,7 @@ npm install
 ```
 
 ```bash
-npm test
-```
-
-```bash
 npm run build:mcpb
 ```
 
-The tests drive the server over stdio with Xero's Demo Company. That is made-up data, read with Xero's connector on 21 December 2026 and saved in `test/demo-company.json`. They need no network. `npm run build:mcpb` writes `dist/cashfloow-xero-<version>.mcpb`.
+`npm run build:mcpb` writes `dist/cashfloow-xero-<version>.mcpb`.
