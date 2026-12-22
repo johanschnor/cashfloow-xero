@@ -7,12 +7,29 @@
     "url": "https://github.com/johanschnor/cashfloow-xero",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
+      "registryType": "npm",
+      "identifier": "cashfloow-xero",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CASHFLOOW_LANG",
+          "description": "en or da.",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "en"
+        }
+      ]
+    },
+    {
       "registryType": "mcpb",
-      "identifier": "https://github.com/johanschnor/cashfloow-xero/releases/download/v1.0.0/cashfloow-xero-1.0.0.mcpb",
-      "fileSha256": "95e30002f47c896c0d33040049effa240ca9bac54a6f513674883646de359f26",
+      "identifier": "https://github.com/johanschnor/cashfloow-xero/releases/download/v1.0.1/cashfloow-xero-1.0.1.mcpb",
+      "fileSha256": "0c6e606dce76f96813e79488bc967e74aaacc183aed879d82c65f1892a6520e5",
       "transport": {
         "type": "stdio"
       }

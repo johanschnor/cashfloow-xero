@@ -1,6 +1,6 @@
 # Cashfloow for Xero
 
-Cash forecasting and receivables analysis for businesses on Xero, as a Claude Desktop extension. Free, MIT.
+Cash forecasting and receivables analysis for businesses on Xero, as a Claude Desktop extension and an npm package. Free, MIT.
 
 Claude gets finished analyses instead of raw data:
 
@@ -18,7 +18,15 @@ Not affiliated with Xero.
 
 Cashfloow for Xero has no access to Xero itself. It needs no keys and writes nothing anywhere.
 
-You connect Xero's own connector in Claude (Settings → Connectors → Xero) and install this extension. When you ask about cash, Claude:
+You connect Xero's own connector in Claude (Settings → Connectors → Xero) and install Cashfloow for Xero:
+
+- **Claude Desktop:** download [cashfloow-xero.mcpb](https://github.com/johanschnor/cashfloow-xero/releases/latest/download/cashfloow-xero.mcpb) and double-click it.
+- **Claude Code** (Node.js 18+): `claude mcp add cashfloow-xero -- npx -y cashfloow-xero`
+- **Other MCP clients:** the command is `npx -y cashfloow-xero`. The client also needs access to Xero's connector. Without Xero, the sample company works.
+
+Tools and answers are in English; `CASHFLOOW_LANG=da` gives Danish.
+
+When you ask about cash, Claude:
 
 1. calls `xero_start_import` with the organisation's name, base currency and country from `get_organisation_info`
 2. reads invoices and bills with Xero's `get_invoices` and `get_bills`, page by page, and passes every page on (`xero_add_invoices`, `xero_add_bills`)

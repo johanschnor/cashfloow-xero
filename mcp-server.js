@@ -12,7 +12,7 @@ import { loadSample } from "cashfloow/lib/sample.js";
 import { tr } from "cashfloow/lib/i18n.js";
 import { XeroImport, ImportError } from "./lib/xero.js";
 
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 if (!process.env.CASHFLOOW_LANG) process.env.CASHFLOOW_LANG = "en"; // English unless the user picks Danish
 
 export const XERO_SOURCE = { id: "xero", en: "xero", name: "Xero",

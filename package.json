@@ -1,18 +1,44 @@
 {
   "name": "cashfloow-xero",
-  "version": "1.0.0",
-  "private": true,
+  "version": "1.0.1",
+  "mcpName": "io.github.johanschnor/cashfloow-xero",
+  "description": "MCP server that gives Claude finished analyses of cash flow, receivables, suppliers and sales from Xero, read with Xero's own connector. English or Danish.",
+  "license": "MIT",
+  "author": "johanschnor (https://johanschnor.github.io)",
   "type": "module",
-  "description": "Cashfloow for Xero: Cashfloow's cash flow, receivables, supplier and sales analyses on data that Claude reads with Xero's own connector. Free.",
   "main": "mcp-server.js",
+  "bin": {
+    "cashfloow-xero": "mcp-server.js"
+  },
+  "files": [
+    "mcp-server.js",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "start": "node mcp-server.js",
     "test": "node scripts/test.mjs",
-    "build:mcpb": "node scripts/build-mcpb.mjs"
+    "build:mcpb": "node scripts/build-mcpb.mjs",
+    "prepublishOnly": "npm test"
   },
   "engines": {
     "node": ">=18"
   },
+  "keywords": [
+    "accounting",
+    "bas",
+    "cash-flow",
+    "cash-forecast",
+    "claude",
+    "gst",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "receivables",
+    "vat",
+    "xero"
+  ],
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "cashfloow": "1.3.0",
@@ -21,5 +47,12 @@
   "devDependencies": {
     "@anthropic-ai/mcpb": "2.1.2"
   },
-  "license": "MIT"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johanschnor/cashfloow-xero.git"
+  },
+  "homepage": "https://github.com/johanschnor/cashfloow-xero#readme",
+  "bugs": {
+    "url": "https://github.com/johanschnor/cashfloow-xero/issues"
+  }
 }
