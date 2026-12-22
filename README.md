@@ -62,4 +62,4 @@ npm install
 npm run build:mcpb
 ```
 
-`npm run build:mcpb` writes `dist/cashfloow-xero-<version>.mcpb`.
+`npm run build:mcpb` writes `dist/cashfloow-xero.mcpb`. Upload it to each release under that name, so https://github.com/johanschnor/cashfloow-xero/releases/latest/download/cashfloow-xero.mcpb always gives the newest version.

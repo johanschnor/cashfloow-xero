@@ -1,4 +1,5 @@
-// Builds dist/cashfloow-xero-<version>.mcpb, the Claude Desktop extension (free).
+// Builds dist/cashfloow-xero.mcpb, the Claude Desktop extension (free). The name has no version, so the link
+// releases/latest/download/cashfloow-xero.mcpb always gets the newest release.
 // Stages the runtime files with production dependencies only (the open-source "cashfloow" package is copied in,
 // not linked), fills in the version and the tool list from the running server, then validates and packs.
 //   npm run build:mcpb
@@ -44,7 +45,7 @@ manifest.tools = tools.map((t) => ({ name: t.name, description: t.description })
 fs.writeFileSync(path.join(stage, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
 fs.rmSync(path.join(stage, ".npmrc"));
 
-const out = path.join(dist, `cashfloow-xero-${pkg.version}.mcpb`);
+const out = path.join(dist, "cashfloow-xero.mcpb");
 execFileSync(mcpb, ["validate", path.join(stage, "manifest.json")], { stdio: "inherit" });
 execFileSync(mcpb, ["pack", stage, out], { stdio: "inherit" });
 console.log(`\n${tools.length} tools, ${out}`);

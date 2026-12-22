@@ -7,7 +7,7 @@
   "main": "mcp-server.js",
   "scripts": {
     "start": "node mcp-server.js",
-    "test": "node test/xero.test.mjs",
+    "test": "node scripts/test.mjs",
     "build:mcpb": "node scripts/build-mcpb.mjs"
   },
   "engines": {
