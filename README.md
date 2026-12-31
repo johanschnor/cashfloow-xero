@@ -1,5 +1,7 @@
 # Cashfloow for Xero
 
+[![Cashfloow for Xero MCP server](https://mcprush.com/badge/cashfloow-for-xero-mcp/card.svg)](https://mcprush.com/to/cashfloow-for-xero-mcp?ref=badge)
+
 Cash forecasting and receivables analysis for businesses on Xero, as a Claude Desktop extension and an npm package. Free, MIT.
 
 Claude gets finished analyses instead of raw data:
